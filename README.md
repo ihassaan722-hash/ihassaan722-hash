@@ -2,7 +2,7 @@
 
 **BS Artificial Intelligence | FAST National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad**
 
-I’m an undergraduate student interested in **software engineering, artificial intelligence, data analysis, and robotics**. I enjoy building practical projects and understanding the systems behind them—from C++ applications and Python graph algorithms to embedded systems.
+I’m an undergraduate student interested in **software engineering, artificial intelligence, data analysis, and robotics**. I enjoy building practical projects and understanding the systems behind them from C++ applications and Python graph algorithms to embedded systems.
 
 I’m exploring **software engineering and research internship opportunities** where I can learn, contribute, and grow as a developer.
 
