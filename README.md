@@ -1,16 +1,47 @@
-## Hi there 👋
+# Muhammad Hassaan Bin Imran
 
-<!--
-**ihassaan722-hash/ihassaan722-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BS Artificial Intelligence | FAST National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad**
 
-Here are some ideas to get you started:
+I’m an undergraduate student interested in **software engineering, artificial intelligence, data analysis, and robotics**. I enjoy building practical projects and understanding the systems behind them—from C++ applications and Python graph algorithms to embedded systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m exploring **software engineering and research internship opportunities** where I can learn, contribute, and grow as a developer.
+
+## Technical Skills
+
+- **Languages:** Python, C++
+- **Software development:** Object-oriented programming, problem-solving, file handling, algorithms
+- **Data & AI:** NumPy, pandas, exploratory data analysis, graph analysis, data visualization
+- **Robotics & embedded systems:** ESP32, Arduino, sensors, motor control
+- **Tools:** Git, GitHub, VS Code, Visual Studio
+
+## Featured Projects
+
+### [Smart Campus Management System](https://github.com/ihassaan722-hash/Smart-Campus-Management-System)
+**C++20 | Object-Oriented Programming**
+
+A console-based application for managing campus assets, employees, maintenance requests, repair histories, and costs. The project applies inheritance, abstract classes, polymorphism, and modular software design.
+
+[View source code and documentation](https://github.com/ihassaan722-hash/Smart-Campus-Management-System)
+
+### [Network Motif Detection in an Email Network](https://github.com/ihassaan722-hash/Discrete-Structures-Project-2026)
+**Python | Graph Algorithms | Data Analysis**
+
+A team project analyzing email communication patterns using connected triad classification, degree-preserving randomization, Z-scores, and comparative visualizations across departments.
+
+[View source code and results](https://github.com/ihassaan722-hash/Discrete-Structures-Project-2026)
+
+## Experience & Leadership
+
+- **Teaching Assistant:** Supporting two university courses
+- **Head of Finance:** FAST Developers Club
+- **Head of Finance:** FAST Adventure Society
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/hassaan-imran-/)
+- [Email](mailto:i.hassaan722@gmail.com)
+- [GitHub](https://github.com/ihassaan722-hash)
+
+---
+
+*Always learning, building, and improving.*
