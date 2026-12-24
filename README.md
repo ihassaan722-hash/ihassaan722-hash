@@ -2,9 +2,13 @@
 
 **BS Artificial Intelligence | FAST National University of Computer and Emerging Sciences (FAST-NUCES), Islamabad**
 
-I’m an undergraduate student interested in **software engineering, artificial intelligence, data analysis, and robotics**. I enjoy building practical projects and understanding the systems behind them from C++ applications and Python graph algorithms to embedded systems.
+## About Me
 
-I’m exploring **software engineering and research internship opportunities** where I can learn, contribute, and grow as a developer.
+I'm an Artificial Intelligence undergraduate at FAST-NUCES, Islamabad, interested in building intelligent systems that bridge software and the physical world.
+
+My interests include **Physical AI, robotics, computer vision, autonomous systems, embedded systems, and software engineering.** I enjoy translating theoretical concepts into practical solutions through hands-on development, experimentation, and problem-solving.
+
+Beyond academics, I serve as a Teaching Assistant and Head of Finance at FAST Developers Club and FAST Adventure Society.
 
 ## Technical Skills
 
@@ -57,4 +61,4 @@ A team project analyzing email communication patterns using connected triad clas
 
 ---
 
-*Always learning, building, and improving.*
+*Driven by curiosity. Focused on innovation. Always building.*
