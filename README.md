@@ -31,7 +31,7 @@ A five-member academic project at FAST-NUCES featuring dual-camera computer visi
 ### [Robot Navigation & Simulation](https://github.com/ihassaan722-hash/ROS2-Gazebo-Robot-Navigation)
 **ROS 2 | Gazebo | TurtleBot3**
 
-Explored robotic simulation and navigation using a TurtleBot3 Burger model, ROS 2 packages and launch files, developing practical familiarity with robot software architecture and simulated environments.
+Explored TurtleBot3 simulation using ROS 2, Gazebo, RViz, LiDAR and odometry. The repository includes documented reference controllers, navigation-related Python nodes, and a reproducible ROS 2 package setup.
 
 ### [Smart Campus Management System](https://github.com/ihassaan722-hash/Smart-Campus-Management-System)
 **C++20 | Object-Oriented Programming**
