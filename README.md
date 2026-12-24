@@ -20,7 +20,7 @@ I’m exploring **software engineering and research internship opportunities** w
 ### [Red Light, Green Light — Interactive Physical AI System](https://github.com/ihassaan722-hash/Red-Light-Green-Light-Physical-AI)
 **Python | OpenCV | ESP32 | RFID | IoT**
 
-A five-member academic project at FAST-NUCES combining dual-camera motion detection, interactive game logic, distributed ESP32 modules, audiovisual feedback, and RFID-based finish-line validation. My contributions included RFID integration, system calibration, hardware troubleshooting, and collaborative system integration.
+A five-member academic project at FAST-NUCES featuring dual-camera computer vision, randomized game phases, distributed ESP32 modules, a servo-controlled doll head, synchronized audiovisual feedback, and RFID-based finish-line validation.
 
 *Demonstrated at the university project exhibition.*
 
