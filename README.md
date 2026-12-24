@@ -10,11 +10,24 @@ I’m exploring **software engineering and research internship opportunities** w
 
 - **Languages:** Python, C++
 - **Software development:** Object-oriented programming, problem-solving, file handling, algorithms
-- **Data & AI:** NumPy, pandas, exploratory data analysis, graph analysis, data visualization
-- **Robotics & embedded systems:** ESP32, Arduino, sensors, motor control
+- **Data & AI:** OpenCV, NumPy, pandas, exploratory data analysis, graph analysis, data visualization
+- **Robotics & embedded systems:** ROS 2, Gazebo, ESP32, Arduino, RFID, sensors, motor control
+- **Networking:** Wi-Fi, UDP communication, distributed embedded systems
 - **Tools:** Git, GitHub, VS Code, Visual Studio
 
 ## Featured Projects
+
+### Red Light, Green Light — Interactive Physical AI System
+**Python | OpenCV | ESP32 | RFID | IoT**
+
+A five-member academic project at FAST-NUCES combining dual-camera motion detection, interactive game logic, distributed ESP32 modules, audiovisual feedback, and RFID-based finish-line validation. My contributions included RFID integration, system calibration, hardware troubleshooting, and collaborative system integration.
+
+*Demonstrated at the university project exhibition.*
+
+### Robot Navigation & Simulation
+**ROS 2 | Gazebo | TurtleBot3**
+
+Explored robotic simulation and navigation using a TurtleBot3 Burger model, ROS 2 packages and launch files, developing practical familiarity with robot software architecture and simulated environments.
 
 ### [Smart Campus Management System](https://github.com/ihassaan722-hash/Smart-Campus-Management-System)
 **C++20 | Object-Oriented Programming**
