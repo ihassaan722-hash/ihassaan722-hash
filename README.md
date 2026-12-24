@@ -17,14 +17,14 @@ I’m exploring **software engineering and research internship opportunities** w
 
 ## Featured Projects
 
-### Red Light, Green Light — Interactive Physical AI System
+### [Red Light, Green Light — Interactive Physical AI System](https://github.com/ihassaan722-hash/Red-Light-Green-Light-Physical-AI)
 **Python | OpenCV | ESP32 | RFID | IoT**
 
 A five-member academic project at FAST-NUCES combining dual-camera motion detection, interactive game logic, distributed ESP32 modules, audiovisual feedback, and RFID-based finish-line validation. My contributions included RFID integration, system calibration, hardware troubleshooting, and collaborative system integration.
 
 *Demonstrated at the university project exhibition.*
 
-### Robot Navigation & Simulation
+### [Robot Navigation & Simulation](https://github.com/ihassaan722-hash/ROS2-Gazebo-Robot-Navigation)
 **ROS 2 | Gazebo | TurtleBot3**
 
 Explored robotic simulation and navigation using a TurtleBot3 Burger model, ROS 2 packages and launch files, developing practical familiarity with robot software architecture and simulated environments.
